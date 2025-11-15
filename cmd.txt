@@ -1,0 +1,2 @@
+ros2 bag play big_ros_files/ --remap /camera/color/image_raw:=/camera/rgb /camera/aligned_depth_to_color/image_raw:=/camera/depth
+
