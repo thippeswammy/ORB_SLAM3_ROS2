@@ -1,2 +1,7 @@
-ros2 bag play big_ros_files/ --remap /camera/color/image_raw:=/camera/rgb /camera/aligned_depth_to_color/image_raw:=/camera/depth
+-----mono-----
+ros2 bag play big_ros_files/ --remap /camera/color/image_raw:=/camera
+ros2 run orbslam3 mono  ./src/ORB_SLAM3_ROS2/vocabulary/ORBvoc.txt   ./src/ORB_SLAM3_ROS2/config/monocular/buggy.yaml
 
+-----RGB-D-----
+ros2 bag play big_ros_files/ --remap /camera/color/image_raw:=/camera/rgb /camera/aligned_depth_to_color/image_raw:=/camera/depth
+ros2 run orbslam3 rgbd   ./src/ORB_SLAM3_ROS2/vocabulary/ORBvoc.txt   ./src/ORB_SLAM3_ROS2/config/rgb-d/buggy_rgbd.yaml
